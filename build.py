@@ -189,9 +189,10 @@ def news_items(items):
 
 def build_index():
     about_lists = "".join(
-        f'<h3 class="about-h">{esc(l["title"])}</h3>'
-        f'<ul class="about-list">{"".join(f"<li>{inline(x)}</li>" for x in l["items"])}</ul>'
-        for l in C.get("about_lists", []))
+        f'<h3 class="about-h">{esc(a["title"])}</h3>'
+        + (paras(a["text"]) if a.get("text") else "")
+        + (f'<ul class="about-list">{"".join(f"<li>{inline(x)}</li>" for x in a["items"])}</ul>' if a.get("items") else "")
+        for a in C.get("about", []))
     about = view("about", f"""
       <h1><span id="hackingNameTitle" title="Click me">{esc(P["name"])}</span></h1>
       <p class="sub">{P["age"]} years old · {esc(P["location"])}</p>

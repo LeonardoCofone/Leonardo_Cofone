@@ -14,41 +14,45 @@ email = "leonardo.cofone5@gmail.com"
 email_desc = "The fastest way to reach me. I actually read it."
 
 intro = [
-  "I'm Leonardo, I'm {age} and I live in Trento, Italy, where I'm still in high school at the Liceo Scientifico Galileo Galilei.",
-  "Most of my time goes into one question: what deep models actually do with their depth. Right now I study looped language models, which run the same block of layers again and again instead of stacking new ones. You train them for a fixed number of loops, and they often get worse when you let them run longer at test time. [My latest paper](#research) is about why. Before that I worked on attention and built [DSALT](#research), a sparse attention method where each token looks at a local window and at a few landmark tokens chosen by content, instead of at every other token.",
-  "I taught myself machine learning, starting with small [Kaggle](https://www.kaggle.com/zlatan599) projects like Titanic and heart disease prediction, then Andrew Ng's courses, and soon I was building things for real companies: AI agents for social media and lead generation, prompt-driven systems for the payments space, and a memory leak detector that went into production. At some point I started reading papers, and after a while I wanted to write my own.",
-  "In 2026 the Deep Models and Optimization group at the [Max Planck Institute for Intelligent Systems](https://is.mpg.de/) in Tübingen hosted me as a guest researcher for six months. I trained my models on their cluster, presented my work to the group and got feedback from people with far more experience than me, and it changed how I approach research. Earlier, [ICAR-CNR](https://www.icar.cnr.it/) gave me access to their HPC cluster for DSALT. I'm also a mentee of LeadTheFuture.",
+  "I'm Leonardo. I do machine learning research, mostly on how deep models learn and how to make them cheaper. I'm 17, I live in Trento, Italy, and yes, I still go to school in the mornings.",
+]
+about_outro = "I love people\u00a0:) If you want to talk about any of this, [write me](#contact)."
+
+[[about]]
+title = "How it started"
+text = [
+  "I started programming in 2022, mostly thanks to my family. The real hook came later, from a less serious place: Jarvis, in the Avengers movies. An assistant that actually understands you looked like the coolest thing anyone could build. Then I found out about machine learning, realized people were seriously working on it, and that was it.",
 ]
 
-about_outro = "I love people\u00a0:) If you want to talk about looped models, attention or anything else, [write me](#contact)."
-
-interests = "Track and field athlete, training daily and competing at national level. I also like playing chess."
-interests_site = "Track and field: I train every day and compete at national level, mostly running in circles, like my looped models. I also like playing chess."
-
-[[about_lists]]
-title = "How I try to do research"
-items = [
-  "I write the thresholds of a test before I look at the data, with the date.",
-  "Failed tests stay in the paper.",
-  "Every number comes from a script that recomputes it from the raw files.",
-  "A strange, beautiful result is a bug until proven otherwise.",
-  "Someone who didn't write the code checks the key results.",
+[[about]]
+title = "What I'm after"
+text = [
+  "I think AI is the biggest thing humans have ever built, and it's being built right now. My generation is growing up in the middle of it, with tools that were science fiction ten years ago. I don't want to live through it passively. I want to help build it and, if I'm lucky, leave a real mark on it.",
+  "The best moments in research, for me, are when I realize I'm thinking about the same problems the big labs are discussing, or that the exact reasoning I'm following hasn't been written down by anyone yet. Those are the days I remember.",
 ]
 
-[[about_lists]]
-title = "Things I built for fun"
+[[about]]
+title = "A few things I try to stick to"
 items = [
-  "[LerriAI](https://leonardocofone.github.io/LerriAI/), a personal assistant made of agents that plan, remind and summarize.",
-  "[Cofone](https://github.com/LeonardoCofone/cofone), a small Python library for building RAG systems.",
-  "[NeuroVision](https://leonardocofone.github.io/NeuroVision/), to watch a neural network learn, step by step, in the browser.",
-  "[Lock-in](https://github.com/LeonardoCofone/Lock-in), an Android app that limits my own phone use.",
+  "**Serious math.** Books, one after another, and never without experiments: a proof won't tell you what happens on the GPU.",
+  "**Discipline.** Most days aren't exciting, and the work still has to get done.",
+  "**Check everything.** A result that looks too clean is a bug until I can show it isn't. I use AI every day, and I check its work the way I'd check anyone else's, mine included.",
+  "**Mental health first, then everything else.** I try to stay grateful and look at the whole path. Reaching a goal never feels the way you imagined it would, so the road had better be worth it.",
 ]
 
-[[about_lists]]
-title = "Away from the screen"
+[[about]]
+title = "Things I got wrong"
 items = [
-  "Track and field: I train every day and compete at national level.",
-  "Chess.",
+  "I thought AI was 100,000 nested if statements.",
+  "I thought a paper was an idea plus a couple of experiments. Then I found out how many experiments it takes before you can write one sentence without overclaiming.",
+]
+
+[[about]]
+title = "A normal day"
+text = [
+  "School, library, work, study, training, study, sleep. Repeat.",
+  "I do triple jump: hop, step, jump. Basically a looped model with three iterations. I also play chess.",
+  "Things that help: pizza, Laufey, VS Code, a good paper (lately [Exclusive Self Attention](https://arxiv.org/abs/2603.09078)), and *Understanding Analysis* by Stephen Abbott, which I read for fun. Yes, I know.",
 ]
 
 [[links]]
