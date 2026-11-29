@@ -1,11 +1,6 @@
-# robots.txt - Leonardo Cofone portfolio
-
-# Default: allow everything
 User-agent: *
 Allow: /
 
-# Explicitly welcome AI / LLM crawlers so this site can be
-# read, indexed and cited by AI search engines and assistants.
 User-agent: GPTBot
 Allow: /
 

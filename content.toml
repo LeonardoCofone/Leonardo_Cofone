@@ -1,0 +1,419 @@
+[site]
+url = "https://leonardocofone.github.io/Leonardo_Cofone/"
+cv_pdf = "Leonardo_Cofone_CV.pdf"
+title = "Leonardo Cofone"
+description = "Leonardo Cofone, 17, from Trento, Italy. I do research in deep learning, mostly on optimization and the efficiency of neural networks. Papers, projects and CV."
+social_description = "Deep learning research, mostly optimization and efficiency. Papers, projects, CV."
+keywords = "Leonardo Cofone, leonardo cofone, Leonardo Cofone website, Deep Learning, Machine Learning, Optimization, Efficient Deep Learning, Neural Networks, Large Language Models, Artificial Intelligence, Python, GitHub, Kaggle"
+
+[profile]
+name = "Leonardo Cofone"
+age = 17
+location = "Trento, Italy"
+email = "leonardo.cofone5@gmail.com"
+email_desc = "The fastest way to reach me. I actually read it."
+
+intro = [
+  "I'm Leonardo, I'm {age} and I live in Trento, Italy, where I'm still in high school at the Liceo Scientifico Galileo Galilei.",
+  "Most of my time goes into one question: what deep models actually do with their depth. Right now I study looped language models, which run the same block of layers again and again instead of stacking new ones. You train them for a fixed number of loops, and they often get worse when you let them run longer at test time. [My latest paper](#research) is about why. Before that I worked on attention and built [DSALT](#research), a sparse attention method where each token looks at a local window and at a few landmark tokens chosen by content, instead of at every other token.",
+  "I taught myself machine learning, starting with small [Kaggle](https://www.kaggle.com/zlatan599) projects like Titanic and heart disease prediction, then Andrew Ng's courses, and soon I was building things for real companies: AI agents for social media and lead generation, prompt-driven systems for the payments space, and a memory leak detector that went into production. At some point I started reading papers, and after a while I wanted to write my own.",
+  "In 2026 the Deep Models and Optimization group at the [Max Planck Institute for Intelligent Systems](https://is.mpg.de/) in Tübingen hosted me as a guest researcher for six months. I trained my models on their cluster, presented my work to the group and got feedback from people with far more experience than me, and it changed how I approach research. Earlier, [ICAR-CNR](https://www.icar.cnr.it/) gave me access to their HPC cluster for DSALT. I'm also a mentee of LeadTheFuture.",
+]
+
+about_outro = "I love people\u00a0:) If you want to talk about looped models, attention or anything else, [write me](#contact)."
+
+interests = "Track and field athlete, training daily and competing at national level. I also like playing chess."
+interests_site = "Track and field: I train every day and compete at national level, mostly running in circles, like my looped models. I also like playing chess."
+
+[[about_lists]]
+title = "How I try to do research"
+items = [
+  "I write the thresholds of a test before I look at the data, with the date.",
+  "Failed tests stay in the paper.",
+  "Every number comes from a script that recomputes it from the raw files.",
+  "A strange, beautiful result is a bug until proven otherwise.",
+  "Someone who didn't write the code checks the key results.",
+]
+
+[[about_lists]]
+title = "Things I built for fun"
+items = [
+  "[LerriAI](https://leonardocofone.github.io/LerriAI/), a personal assistant made of agents that plan, remind and summarize.",
+  "[Cofone](https://github.com/LeonardoCofone/cofone), a small Python library for building RAG systems.",
+  "[NeuroVision](https://leonardocofone.github.io/NeuroVision/), to watch a neural network learn, step by step, in the browser.",
+  "[Lock-in](https://github.com/LeonardoCofone/Lock-in), an Android app that limits my own phone use.",
+]
+
+[[about_lists]]
+title = "Away from the screen"
+items = [
+  "Track and field: I train every day and compete at national level.",
+  "Chess.",
+]
+
+[[links]]
+label = "ORCID"
+url = "https://orcid.org/0009-0003-3809-2211"
+handle = "0009-0003-3809-2211"
+desc = "My researcher ID. Papers and research outputs live here"
+icon = "orcid"
+
+[[links]]
+label = "GitHub"
+url = "https://github.com/LeonardoCofone"
+handle = "github.com/LeonardoCofone"
+desc = "Where the code lives (and usually works)"
+icon = "github"
+
+[[links]]
+label = "Kaggle"
+url = "https://www.kaggle.com/zlatan599"
+handle = "kaggle.com/zlatan599"
+desc = "Notebooks, lots of experiments and competitions"
+icon = "kaggle"
+
+[[links]]
+label = "LinkedIn"
+url = "https://www.linkedin.com/in/leonardo-cofone/"
+handle = "linkedin.com/in/leonardo-cofone"
+desc = "The serious version of me, or at least I try"
+icon = "linkedin"
+
+[[links]]
+label = "X"
+url = "https://x.com/leonardocofone5"
+handle = "@leonardocofone5"
+desc = "Research updates and half-baked thoughts"
+icon = "x"
+
+[[links]]
+label = "Instagram"
+url = "https://www.instagram.com/leo.cofonee/"
+handle = "@leo.cofonee"
+desc = "Proof that I go outside and touch grass"
+icon = "instagram"
+in_pdf = false
+
+[news_section]
+note = "Yeah, this might be a little outdated. I'm usually too busy doing the things I should be writing about. ;)"
+
+[[news]]
+date = "Now"
+text = "Working on the final versions of my papers. arXiv soon, hopefully."
+
+[[news]]
+date = "2026-11"
+text = "My second preprint is out: *Where the Loss Is Applied Shapes the Timing of Looped Language Models*. Available on [Zenodo](https://doi.org/10.5281/zenodo.24201544), along with the [code and measurements](https://github.com/LeonardoCofone/looped-lm-timing)."
+
+[[news]]
+date = "2026-10"
+text = "Released `dsalt` 1.0.0 on [PyPI](https://pypi.org/project/dsalt/). The optimized Python library took 227 releases to get here. Don't ask."
+
+[[news]]
+date = "2026-09"
+text = "Joined **LeadTheFuture** as a mentee. It's a competitive STEM mentorship program, and I now have a mentor to discuss research, academic choices, and whatever comes next."
+
+[[news]]
+date = "2026-07"
+text = "Joined the Deep Models and Optimization group at **MPI-IS** in Tübingen as a Guest Researcher. Still one of the best experiences I've had. :)"
+
+[[news]]
+date = "2026-06"
+text = "Joined **Airpim** as a Python Developer. Built a memory leak detector from scratch and validated it in production."
+
+[[news]]
+date = "2026-05"
+text = "Published the first version of my DSALT paper on [Zenodo](https://doi.org/10.5281/zenodo.19312826), together with the [official implementation](https://github.com/LeonardoCofone/DSALT)."
+
+[[news]]
+date = "2026-02"
+text = "Started working on my first research paper. I had a lot to learn, and probably underestimated how much there was to figure out."
+
+[[news]]
+date = "2025-08"
+text = "Joined **EgoLog** as an AI Developer, building AI agent systems and automations with n8n."
+
+[[news]]
+date = "2025-07"
+text = "Decided to take AI and mathematics seriously and started studying them full-time. I was hooked, and haven't really stopped since."
+
+[[news]]
+date = "2025-06"
+text = "Joined **Top Evolutions** as an AI Developer, working on AI automation for the payments industry. My first real job."
+
+[[news]]
+date = "2024"
+text = "Discovered **Machine Learning** and fell in love with it almost immediately. Started studying the mathematics behind it, classical ML, then deep learning and CNNs. Eventually, I began building end-to-end pipelines on real datasets."
+
+[[news]]
+date = "2023"
+text = "Got into Python. I loved how simple and readable it was, and started building programs of my own."
+
+[[news]]
+date = "2022"
+text = "My journey **began**. Wrote my first lines of code, fell in love with C++, and started exploring programming."
+
+[[news]]
+date = "2009"
+text = "I was **born**! I did most of the crying; everyone else did the celebrating. ;)"
+
+[[papers]]
+title = "Where the Loss Is Applied Shapes the Timing of Looped Language Models"
+authors = "Leonardo Cofone"
+year = 2026
+status = "Preprint"
+topics = "Looped language models · Test-time compute"
+summary = "Why do looped language models trained at a fixed number of loops get worse when they are run for more loops at test time? This work studies how the placement of the loss shapes the timing of their internal dynamics."
+ack = "Developed during my guest research at the [Max Planck Institute for Intelligent Systems](https://is.mpg.de/), where all models were trained on the institute's compute cluster. Big thanks to Antonio Orvieto, Sajad Movahedi and Vera Milovanović for their feedback and discussions."
+note = "An earlier version is on Zenodo as “Depth-Locked Dynamics in Looped Language Models”."
+links = [
+  { label = "Paper (Zenodo)", url = "https://doi.org/10.5281/zenodo.24201544", kind = "paper" },
+  { label = "Code", url = "https://github.com/LeonardoCofone/looped-lm-timing", kind = "code" },
+]
+
+[[papers]]
+title = "DSALT: Sparse Attention with Adaptive Windows and Content-Selected Landmarks"
+authors = "Leonardo Cofone"
+year = 2026
+status = "Preprint"
+topics = "Transformer architectures · Sparse attention"
+summary = "Looks at how dense softmax attention degrades token representations as layers stack up, and proposes a sparse attention that combines an adaptive local window with a few landmark tokens chosen by content."
+ack = "Experiments run on compute provided by [ICAR-CNR](https://www.icar.cnr.it/), the Institute for High Performance Computing and Networking of the National Research Council of Italy."
+details = [
+  "Dense softmax attention spreads some weight over every token. Over long contexts and many layers that adds up to noise, and token embeddings start to look more and more alike.",
+  "DSALT keeps a local window around each token and adds a few landmark tokens picked from the whole sequence. The landmarks are chosen with an energy-based score that weighs how strong a token's representation is and how much it matters for the output.",
+  "The goal is to cut the token interactions that add nothing while keeping long-range dependencies, so representations get better and the computation gets cheaper. Along the way I also look at how attention structure relates to rank and to how information flows through deep networks.",
+]
+links = [
+  { label = "Paper (Zenodo)", url = "https://doi.org/10.5281/zenodo.19312826", kind = "paper" },
+  { label = "Code", url = "https://github.com/LeonardoCofone/DSALT", kind = "code" },
+  { label = "Python library", url = "https://github.com/LeonardoCofone/dsalt-library", kind = "package" },
+]
+
+[[experience]]
+kind = "program"
+role = "Mentee"
+org = "LeadTheFuture Mentorship"
+org_short = "LeadTheFuture"
+location = "Milan, Italy"
+mode = "Remote"
+start = "2026-09"
+end = "2027-12"
+text = [
+  "Got into LeadTheFuture, a STEM mentorship program that takes fewer than 20% of applicants. I'm paired with a mentor from the tech and research world, and we meet regularly to talk about research, school and what comes next.",
+]
+cv = "Selected for LeadTheFuture, a competitive STEM mentorship program with an acceptance rate below 20%. As part of the program, I receive one-on-one mentorship from an experienced professional in the technology and research field, with regular guidance on my academic development, research interests, and long-term goals."
+
+[[experience]]
+kind = "program"
+role = "Research Collaboration"
+org = "ICAR-CNR, National Research Council of Italy"
+org_url = "https://www.icar.cnr.it/"
+start = "2026-05"
+end = "2026-09"
+text = [
+  "They liked the idea behind DSALT and gave me access to their HPC cluster (ICAR is the CNR's Institute for High Performance Computing and Networking), so that's where its experiments ran.",
+  "I also presented my research there and talked through recent papers and experimental results with the researchers.",
+]
+
+[[experience]]
+role = "Guest Researcher"
+org = "Max Planck Institute for Intelligent Systems"
+org_short = "MPI-IS"
+org_url = "https://is.mpg.de/"
+affiliation = false
+location = "Tübingen, Germany"
+mode = "Hybrid"
+start = "2026-07"
+end = "2026-12"
+text = [
+  "Six months in the Deep Models and Optimization group, working on looped models and on making deep architectures more efficient.",
+  "I read a lot, presented my paper to the group and got feedback from people with far more experience than me. It changed how I do research.",
+]
+cv = "I worked through recent literature on efficient deep architectures and presented my own paper and independent work to the group, discussing directions for improving how deep models scale. Working in that environment and getting feedback from researchers with far more experience than me changed how I approach research problems."
+
+[[experience]]
+role = "Python Developer"
+org = "Airpim Srl"
+type = "Internship"
+location = "Mori, Italy"
+mode = "On-site"
+start = "2026-06"
+end = "2026-06"
+text = [
+  "I built a Python tool that finds memory leaks on its own, with zero dependencies, so it drops into any codebase.",
+  "The hard part was telling real leaks apart from normal allocation noise without fixed thresholds, so the tool adapts its statistics to the process it's watching. When it finds something, it walks the object graph to show what's actually holding the reference, instead of just telling you memory is growing. It was validated in production.",
+]
+cv = "Designed and built a zero-dependency Python tool for automatic memory leak diagnostics: adaptive statistics tell real leaks apart from normal allocation noise, and an object-graph walk finds what actually holds the reference. Validated in production."
+
+[[experience]]
+role = "AI Developer"
+org = "EgoLog Srl"
+location = "Milan, Italy"
+mode = "Remote"
+start = "2025-08"
+end = "2026-02"
+text = [
+  "I built AI agents in n8n for social media management, data enrichment, lead generation and a few other things.",
+  "All of it end to end: figuring out what the client actually needed automated, designing the agents, plugging them into the systems already in place and keeping them running once they were live.",
+]
+cv = "Built and deployed AI agent systems in n8n for social media management, data enrichment and lead generation, end to end: requirements, workflow design, integration with existing systems and maintenance in production."
+
+[[experience]]
+role = "AI Developer"
+org = "Top Evolutions Srl"
+location = "Trento, Italy"
+mode = "Hybrid"
+start = "2025-06"
+end = "2025-09"
+text = [
+  "My first real job. I worked on AI automation for businesses in payments, building prompt-driven systems that matched merchants with the payment provider that actually fit them, plus some lead generation automation.",
+  "At first I trained models on the client's data, then the work moved to prompt engineering: getting the model to reason over real business constraints instead of giving recommendations that only sounded plausible.",
+]
+cv = "AI automation for businesses in the payments space: prompt-driven systems that matched merchants with the best-fitting payment provider, plus lead generation automation. Early on also trained models on the client's data."
+
+[projects_section]
+show_on_site = false
+intro = "Developed multiple personal AI projects, including deep learning models for computer vision, predictive analytics, and natural language processing, demonstrating hands-on experience across both research and applied AI. More work on my GitHub and Kaggle profiles."
+
+[[projects]]
+name = "dsalt"
+tag = "PyTorch library · Sparse attention"
+in_pdf = false
+logo = "images/logo_DSALT.png"
+summary = "The official PyTorch implementation of DSALT, with Triton kernels on CUDA and a fallback everywhere else. Install it with `pip install dsalt`."
+links = [
+  { label = "GitHub", url = "https://github.com/LeonardoCofone/dsalt-library", kind = "code" },
+  { label = "PyPI", url = "https://pypi.org/project/dsalt/", kind = "package" },
+]
+
+[[projects]]
+name = "Cofone"
+tag = "Python library · RAG"
+summary = "An open-source Python library for building RAG systems with a fluent DSL: a queryable knowledge base in a few lines of code. Supports 19 LLM providers and 10 embedding providers, BM25 and FAISS search, chat memory, streaming and structured Pydantic output."
+cv = "Open-source Python library for building RAG systems with a fluent DSL. Supports 19 LLM and 10 embedding providers, BM25 and FAISS search, chat memory, streaming and structured Pydantic output; sources include files, PDFs, URLs, Wikipedia and YouTube."
+links = [
+  { label = "GitHub", url = "https://github.com/LeonardoCofone/cofone", kind = "code" },
+  { label = "PyPI", url = "https://pypi.org/project/cofone/", kind = "package" },
+]
+
+[[projects]]
+name = "LerriAI"
+tag = "AI assistant · LLM agents · Productivity"
+logo = "images/LOGO_LERRI.png"
+summary = "A powerful personal AI assistant to help you organize your life, manage everything with ease."
+status = "Currently offline"
+details = [
+  "LerriAI is built around a simple idea: most people don’t lack ability, they struggle with organization. Life throws countless tasks, deadlines, emails, routines, goals, and unexpected problems at us, and even the most motivated individuals can easily feel overwhelmed. LerriAI exists to manage that complexity. It is not just a chatbot or a simple assistant, it is a living system of intelligent agents that work together to structure your day, support your decisions, and keep your personal world running smoothly. Each agent has a specific role, analyzing your habits, priorities, and preferences, planning, reminding, optimizing, summarizing, and tracking progress, while communicating through a shared intelligence layer. In this way, LerriAI turns chaos into order, complexity into clarity, and everyday distractions into focused, actionable guidance, helping you stay on track with what truly matters.",
+]
+cv = "Personal assistant built on a multi-agent architecture: specialized agents automate daily workflows through Google Workspace integrations (Calendar, Gmail, Drive, Sheets), with proactive daily reports and event-based notifications. Cross-platform PWA, Node.js backend."
+links = [
+  { label = "Live demo", url = "https://leonardocofone.github.io/LerriAI/", kind = "live" },
+  { label = "Frontend", url = "https://github.com/LeonardoCofone/LerriAI", kind = "code" },
+  { label = "Full code", url = "https://github.com/LeonardoCofone/LerriAI_PUBLIC", kind = "code" },
+]
+
+[[projects]]
+name = "NeuroVision"
+tag = "Interactive visualizer · Neural networks"
+logo = "images/neurovision.png"
+summary = "A neural network visualizer: explore how neural networks learn, step by step, right in the browser."
+in_pdf = false
+links = [
+  { label = "Live demo", url = "https://leonardocofone.github.io/NeuroVision/", kind = "live" },
+  { label = "GitHub", url = "https://github.com/LeonardoCofone/NeuroVision", kind = "code" },
+]
+
+[[education]]
+title = "Galileo Galilei Scientific High School"
+place = "Trento, Italy"
+when = "Graduating in June 2028"
+text = "Still in high school, on the scientific track, so a lot of math and science."
+
+[[education]]
+title = "Independent study in Artificial Intelligence"
+when = "Ongoing"
+text = "Projects, online courses, competitions, books and a LOT of research papers. ;)\nI probably read more papers than I drink glasses of water."
+
+[certifications_section]
+intro = "The courses I took when I was starting out: the theory, plus hands-on work on real datasets. Click a title to see the certificate."
+
+[[certifications]]
+title = "Machine Learning Specialization"
+issuer = "Andrew Ng - Stanford University"
+hours = 94
+url = "https://www.coursera.org/account/accomplishments/specialization/9CXATJPKRAS5"
+image = "images/ML_specialization.png"
+desc = "Foundations of supervised and unsupervised learning with practical implementation in Python."
+
+[[certifications]]
+title = "Supervised Machine Learning"
+issuer = "Andrew Ng - DeepLearning.AI"
+hours = 33
+url = "https://www.coursera.org/account/accomplishments/verify/EU0L4XLYF1VE"
+image = "images/supervised.png"
+desc = "Core concepts in regression, classification, and evaluation metrics."
+
+[[certifications]]
+title = "Unsupervised ML, RL, Recommenders"
+issuer = "Andrew Ng - DeepLearning.AI"
+hours = 27
+url = "https://www.coursera.org/account/accomplishments/verify/7289GV5H0HO2"
+image = "images/UL_course.png"
+desc = "Clustering, recommender systems, and reinforcement learning fundamentals."
+
+[[certifications]]
+title = "Advanced Learning Algorithms"
+issuer = "Andrew Ng - DeepLearning.AI"
+hours = 34
+url = "https://www.coursera.org/account/accomplishments/verify/O25SPPFUHF47"
+image = "images/Advanced.png"
+desc = "Neural networks, optimization, and regularization techniques."
+
+[[certifications]]
+title = "Computer Vision & Image Processing"
+issuer = "IBM"
+hours = 22
+url = "https://www.coursera.org/account/accomplishments/verify/74QPOKOJLUBN"
+image = "images/Computer_vision.png"
+desc = "Image processing, detection, and classification using OpenCV."
+
+[[certifications]]
+title = "Machine Learning Capstone"
+issuer = "IBM"
+hours = 20
+url = "https://www.coursera.org/account/accomplishments/verify/5DKHOI3B3EXH"
+image = "images/ML_Capstone.png"
+desc = "End-to-end machine learning pipeline on real-world datasets."
+
+[[certifications]]
+title = "Machine Learning with Python"
+issuer = "IBM"
+hours = 20
+url = "https://www.coursera.org/account/accomplishments/verify/05THE08VL8WP"
+image = "images/ML_python.png"
+desc = "Model development using Python and scikit-learn."
+
+[[skills]]
+label = "Programming"
+text = "Python (advanced), C++ (basic). Web: HTML, CSS, JavaScript (basic)."
+
+[[skills]]
+label = "Frameworks & tools"
+text = "PyTorch, TensorFlow, Triton, scikit-learn, NumPy, pandas, Hugging Face, CUDA, Git, LaTeX, n8n."
+
+[[skills]]
+label = "Artificial Intelligence & Machine Learning"
+text = "Supervised and unsupervised learning, deep learning, computer vision, predictive modeling and NLP. LLM-based systems built on both pre-trained and custom models."
+
+[[languages]]
+name = "Italian"
+level = "Native"
+
+[[languages]]
+name = "English"
+level = "Advanced"
+
+[[languages]]
+name = "German"
+level = "Basic"

@@ -1,1 +1,10 @@
 .claude/
+__pycache__/
+*.bak
+MIO.md
+REGOLE.md
+CV Leonardo Cofone.pdf
+CV_FINALE.pdf
+images/da prendere spunto per favicon.png
+Thumbs.db
+desktop.ini

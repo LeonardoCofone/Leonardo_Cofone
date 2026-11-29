@@ -1,50 +1,90 @@
 # Leonardo Cofone
 
-> Leonardo Cofone is a 17-year-old AI Researcher & Engineer from Italy, focused on Machine Learning, Deep Learning, Natural Language Processing (NLP) and Large Language Models (LLMs). He builds and researches intelligent systems and real-world AI applications, working with both pre-trained and custom models, and developing AI agents capable of learning, reasoning and solving real-world tasks.
+> Leonardo Cofone is 17, from Trento, Italy, and does research in deep learning, mainly optimization and the efficiency of deep models. He also builds real-world AI systems and AI agents.
 
 Official website: https://leonardocofone.github.io/Leonardo_Cofone/
+CV (PDF): https://leonardocofone.github.io/Leonardo_Cofone/Leonardo_Cofone_CV.pdf
 
 ## Profile
 
 - **Name:** Leonardo Cofone
-- **Role:** AI Researcher & Engineer
 - **Age:** 17
 - **Location:** Trento, Italy
-- **Education:** Galileo Galilei Scientific High School, Trento (expected graduation: June 2028)
-- **Core skills:** Python (advanced), C++ (basic), HTML, CSS, JavaScript (basic), Machine Learning, Deep Learning, Computer Vision, NLP, LLMs, AI agents, prompt engineering, neural networks, predictive modeling.
+- **Education:** Galileo Galilei Scientific High School, Trento, Italy (Graduating in June 2028)
+- **Programming:** Python (advanced), C++ (basic). Web: HTML, CSS, JavaScript (basic).
+- **Frameworks & tools:** PyTorch, TensorFlow, Triton, scikit-learn, NumPy, pandas, Hugging Face, CUDA, Git, LaTeX, n8n.
+- **Artificial Intelligence & Machine Learning:** Supervised and unsupervised learning, deep learning, computer vision, predictive modeling and NLP. LLM-based systems built on both pre-trained and custom models.
+- **Languages:** Italian (native), English (advanced), German (basic)
+
+## Research
+
+- **Where the Loss Is Applied Shapes the Timing of Looped Language Models** (Preprint, 2026): Why do looped language models trained at a fixed number of loops get worse when they are run for more loops at test time? This work studies how the placement of the loss shapes the timing of their internal dynamics. Developed during my guest research at the Max Planck Institute for Intelligent Systems, where all models were trained on the institute's compute cluster. Big thanks to Antonio Orvieto, Sajad Movahedi and Vera Milovanović for their feedback and discussions.
+  - Paper (Zenodo): https://doi.org/10.5281/zenodo.24201544
+  - Code: https://github.com/LeonardoCofone/looped-lm-timing
+- **DSALT: Sparse Attention with Adaptive Windows and Content-Selected Landmarks** (Preprint, 2026): Looks at how dense softmax attention degrades token representations as layers stack up, and proposes a sparse attention that combines an adaptive local window with a few landmark tokens chosen by content. Experiments run on compute provided by ICAR-CNR, the Institute for High Performance Computing and Networking of the National Research Council of Italy.
+  - Paper (Zenodo): https://doi.org/10.5281/zenodo.19312826
+  - Code: https://github.com/LeonardoCofone/DSALT
+  - Python library: https://github.com/LeonardoCofone/dsalt-library
 
 ## Experience
 
-- **Mentee** – Lead The Future Mentorship, Milan, Italy (September 2026 – Present, remote): Among the few Italian students selected as mentees for LeadTheFuture, a leading non-profit mentorship organization for STEM students (acceptance rate below 20%), receiving one-on-one guidance from high-impact mentors from hubs such as Silicon Valley and CERN.
-- **Guest Researcher** – Max Planck Institute for Intelligent Systems (MPI-IS), Tübingen, Germany (July 2026 – Present, hybrid): Research collaboration in the Deep Models and Optimization group, working on looped models and the efficiency of deep architectures. Worked through recent literature on efficient deep architectures and presented his own paper and independent work to the group.
-- **Python Developer** – Airpim Srl, Rovereto, Italy (June 2026, 1 month, on-site): Designed and built a zero-dependency Python tool for automatic memory leak diagnostics, with adaptive statistics that tell real leaks apart from normal allocation noise and root-cause localization on the object graph. Validated in production.
+- **Mentee** – LeadTheFuture Mentorship, Milan, Italy (September 2026 – Present, remote): Selected for LeadTheFuture, a competitive STEM mentorship program with an acceptance rate below 20%. As part of the program, I receive one-on-one mentorship from an experienced professional in the technology and research field, with regular guidance on my academic development, research interests, and long-term goals.
+- **Research Collaboration** – ICAR-CNR, National Research Council of Italy (May 2026 – September 2026, 5 months): They liked the idea behind DSALT and gave me access to their HPC cluster (ICAR is the CNR's Institute for High Performance Computing and Networking), so that's where its experiments ran.
+- **Guest Researcher** – Max Planck Institute for Intelligent Systems, Tübingen, Germany (July 2026 – Present, hybrid): I worked through recent literature on efficient deep architectures and presented my own paper and independent work to the group, discussing directions for improving how deep models scale. Working in that environment and getting feedback from researchers with far more experience than me changed how I approach research problems.
+- **Python Developer** – Airpim Srl, Mori, Italy (June 2026, 1 month, on-site): Designed and built a zero-dependency Python tool for automatic memory leak diagnostics: adaptive statistics tell real leaks apart from normal allocation noise, and an object-graph walk finds what actually holds the reference. Validated in production.
 - **AI Developer** – EgoLog Srl, Milan, Italy (August 2025 – February 2026, 7 months, remote): Built and deployed AI agent systems in n8n for social media management, data enrichment and lead generation, end to end: requirements, workflow design, integration with existing systems and maintenance in production.
-- **AI Developer** – Top Evolutions Srl, Trento, Italy (June 2025 – August 2025, 3 months, hybrid): AI automation for businesses in the payments space, building prompt-driven systems that matched merchants with the most suitable payment provider, plus lead generation automation. Early on also trained models on the client's data.
+- **AI Developer** – Top Evolutions Srl, Trento, Italy (June 2025 – September 2025, 4 months, hybrid): AI automation for businesses in the payments space: prompt-driven systems that matched merchants with the best-fitting payment provider, plus lead generation automation. Early on also trained models on the client's data.
 
-## Research & Projects
+## Projects
 
-- **DSALT (Dynamic Sparse Attention with Landmark Tokens)**: Research on Transformer attention mechanisms. Introduces a dynamic sparse attention mechanism combining local windowed attention with globally selected landmark tokens (hybrid energy-based scoring) to improve long-context efficiency and representation quality.
-  - Paper (Zenodo): https://zenodo.org/records/19312826
-  - Official Python library: https://github.com/LeonardoCofone/dsalt-library
-- **LerriAI**: A personal AI assistant built as a system of intelligent agents that plan, remind, summarize and track progress to help users organize their lives. (Currently offline)
+- **dsalt** – PyTorch library · Sparse attention: The official PyTorch implementation of DSALT, with Triton kernels on CUDA and a fallback everywhere else. Install it with pip install dsalt.
+  - GitHub: https://github.com/LeonardoCofone/dsalt-library
+  - PyPI: https://pypi.org/project/dsalt/
+- **Cofone** – Python library · RAG: Open-source Python library for building RAG systems with a fluent DSL. Supports 19 LLM and 10 embedding providers, BM25 and FAISS search, chat memory, streaming and structured Pydantic output; sources include files, PDFs, URLs, Wikipedia and YouTube.
+  - GitHub: https://github.com/LeonardoCofone/cofone
+  - PyPI: https://pypi.org/project/cofone/
+- **LerriAI** – AI assistant · LLM agents · Productivity: Personal assistant built on a multi-agent architecture: specialized agents automate daily workflows through Google Workspace integrations (Calendar, Gmail, Drive, Sheets), with proactive daily reports and event-based notifications. Cross-platform PWA, Node.js backend. (Currently offline)
   - Live demo: https://leonardocofone.github.io/LerriAI/
-  - Frontend repo: https://github.com/LeonardoCofone/LerriAI
-  - Full code repo: https://github.com/LeonardoCofone/LerriAI_PUBLIC
+  - Frontend: https://github.com/LeonardoCofone/LerriAI
+  - Full code: https://github.com/LeonardoCofone/LerriAI_PUBLIC
+- **NeuroVision** – Interactive visualizer · Neural networks: A neural network visualizer: explore how neural networks learn, step by step, right in the browser.
+  - Live demo: https://leonardocofone.github.io/NeuroVision/
+  - GitHub: https://github.com/LeonardoCofone/NeuroVision
 
 ## Certifications
 
-- Machine Learning Specialization - Andrew Ng, Stanford University (94h)
-- Supervised Machine Learning - Andrew Ng, DeepLearning.AI (33h)
-- Unsupervised ML, Recommenders, Reinforcement Learning - Andrew Ng, DeepLearning.AI (27h)
-- Advanced Learning Algorithms - Andrew Ng, DeepLearning.AI (34h)
+- Machine Learning Specialization - Andrew Ng - Stanford University (94h)
+- Supervised Machine Learning - Andrew Ng - DeepLearning.AI (33h)
+- Unsupervised ML, RL, Recommenders - Andrew Ng - DeepLearning.AI (27h)
+- Advanced Learning Algorithms - Andrew Ng - DeepLearning.AI (34h)
 - Computer Vision & Image Processing - IBM (22h)
 - Machine Learning Capstone - IBM (20h)
 - Machine Learning with Python - IBM (20h)
 
+## News
+
+- Now: Working on the final versions of my papers. arXiv soon, hopefully.
+- November 2026: My second preprint is out: Where the Loss Is Applied Shapes the Timing of Looped Language Models. Available on Zenodo, along with the code and measurements.
+- October 2026: Released dsalt 1.0.0 on PyPI. The optimized Python library took 227 releases to get here. Don't ask.
+- September 2026: Joined LeadTheFuture as a mentee. It's a competitive STEM mentorship program, and I now have a mentor to discuss research, academic choices, and whatever comes next.
+- July 2026: Joined the Deep Models and Optimization group at MPI-IS in Tübingen as a Guest Researcher. Still one of the best experiences I've had. :)
+- June 2026: Joined Airpim as a Python Developer. Built a memory leak detector from scratch and validated it in production.
+- May 2026: Published the first version of my DSALT paper on Zenodo, together with the official implementation.
+- February 2026: Started working on my first research paper. I had a lot to learn, and probably underestimated how much there was to figure out.
+- August 2025: Joined EgoLog as an AI Developer, building AI agent systems and automations with n8n.
+- July 2025: Decided to take AI and mathematics seriously and started studying them full-time. I was hooked, and haven't really stopped since.
+- June 2025: Joined Top Evolutions as an AI Developer, working on AI automation for the payments industry. My first real job.
+- 2024: Discovered Machine Learning and fell in love with it almost immediately. Started studying the mathematics behind it, classical ML, then deep learning and CNNs. Eventually, I began building end-to-end pipelines on real datasets.
+- 2023: Got into Python. I loved how simple and readable it was, and started building programs of my own.
+- 2022: My journey began. Wrote my first lines of code, fell in love with C++, and started exploring programming.
+- 2009: I was born! I did most of the crying; everyone else did the celebrating. ;)
+
 ## Links
 
 - Email: leonardo.cofone5@gmail.com
+- ORCID: https://orcid.org/0009-0003-3809-2211
 - GitHub: https://github.com/LeonardoCofone
 - Kaggle: https://www.kaggle.com/zlatan599
 - LinkedIn: https://www.linkedin.com/in/leonardo-cofone/
+- X: https://x.com/leonardocofone5
 - Instagram: https://www.instagram.com/leo.cofonee/
