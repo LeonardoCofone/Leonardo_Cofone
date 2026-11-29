@@ -26,7 +26,7 @@ function scramble(el, { speed = 100, step = 0.3 } = {}) {
   let iterations = 0;
   el.style.display = 'inline-block';
   el.style.minWidth = '';
-  el.style.minWidth = el.getBoundingClientRect().width + 'px';
+  el.style.minWidth = Math.min(el.getBoundingClientRect().width, el.parentElement.clientWidth) + 'px';
   function animate() {
     el.textContent = text.split('')
       .map((ch, i) => (i < iterations || ch === ' ') ? ch : LETTERS[Math.floor(Math.random() * LETTERS.length)])
@@ -36,6 +36,7 @@ function scramble(el, { speed = 100, step = 0.3 } = {}) {
       setTimeout(() => requestAnimationFrame(animate), speed / 3);
     } else {
       el.textContent = text;
+      el.style.minWidth = '';
       el.dataset.animating = 'false';
     }
   }

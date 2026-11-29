@@ -74,7 +74,7 @@ CV (PDF): https://leonardocofone.github.io/Leonardo_Cofone/Leonardo_Cofone_CV.pd
 - August 2025: Joined EgoLog as an AI Developer, building AI agent systems and automations with n8n.
 - July 2025: Decided to take AI and mathematics seriously and started studying them full-time. I was hooked, and haven't really stopped since.
 - June 2025: Joined Top Evolutions as an AI Developer, working on AI automation for the payments industry. My first real job.
-- 2024: Discovered Machine Learning and fell in love with it almost immediately. Started studying the mathematics behind it, classical ML, then deep learning and CNNs. Eventually, I began building end-to-end pipelines on real datasets.
+- 2024: Discovered Machine Learning (thanks Jarvis) and fell in love with it almost immediately. Started studying the mathematics behind it, classical ML, then deep learning and CNNs. Eventually, I began building end-to-end pipelines on real datasets.
 - 2023: Got into Python. I loved how simple and readable it was, and started building programs of my own.
 - 2022: My journey began. Wrote my first lines of code, fell in love with C++, and started exploring programming.
 - 2009: I was born! I did most of the crying; everyone else did the celebrating. ;)

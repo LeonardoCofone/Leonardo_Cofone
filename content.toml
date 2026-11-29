@@ -14,21 +14,20 @@ email = "leonardo.cofone5@gmail.com"
 email_desc = "The fastest way to reach me. I actually read it."
 
 intro = [
-  "I'm Leonardo. I do machine learning research, mostly on how deep models learn and how to make them cheaper. I'm 17, I live in Trento, Italy, and yes, I still go to school in the mornings.",
+  "I'm Leonardo. I do machine learning research, mostly on how deep models learn and how to make them cheaper. I'm 17, I live in Trento, Italy, and yes, I still have to go to high school in the mornings :(",
 ]
 about_outro = "I love people\u00a0:) If you want to talk about any of this, [write me](#contact)."
 
 [[about]]
 title = "How it started"
 text = [
-  "I started programming in 2022, mostly thanks to my family. The real hook came later, from a less serious place: Jarvis, in the Avengers movies. An assistant that actually understands you looked like the coolest thing anyone could build. Then I found out about machine learning, realized people were seriously working on it, and that was it.",
+  "I started programming in 2022, mostly thanks to my family. The real hook came later, from a less serious place: Jarvis, in the Avengers movies. An assistant that actually understands you looked like the coolest thing anyone could build. Then I found out about machine learning, realized people were seriously working on it, and that was it. Kind of an easy story, no tearjerker.",
 ]
 
 [[about]]
 title = "What I'm after"
 text = [
-  "I think AI is the biggest thing humans have ever built, and it's being built right now. My generation is growing up in the middle of it, with tools that were science fiction ten years ago. I don't want to live through it passively. I want to help build it and, if I'm lucky, leave a real mark on it.",
-  "The best moments in research, for me, are when I realize I'm thinking about the same problems the big labs are discussing, or that the exact reasoning I'm following hasn't been written down by anyone yet. Those are the days I remember.",
+  "I think AI is the biggest thing humans have ever built (huge words, I know), and it's being built right now. My generation is growing up in the middle of it, with tools that were science fiction ten years ago. I don't want to live through it passively. I want to help build it and, if I'm lucky, leave a real mark on it.",
 ]
 
 [[about]]
@@ -43,7 +42,7 @@ items = [
 [[about]]
 title = "Things I got wrong"
 items = [
-  "I thought AI was 100,000 nested if statements.",
+  "I thought AI was 100,000 nested if statements hahahah.",
   "I thought a paper was an idea plus a couple of experiments. Then I found out how many experiments it takes before you can write one sentence without overclaiming.",
 ]
 
@@ -147,7 +146,7 @@ text = "Joined **Top Evolutions** as an AI Developer, working on AI automation f
 
 [[news]]
 date = "2024"
-text = "Discovered **Machine Learning** and fell in love with it almost immediately. Started studying the mathematics behind it, classical ML, then deep learning and CNNs. Eventually, I began building end-to-end pipelines on real datasets."
+text = "Discovered **Machine Learning** (thanks Jarvis) and fell in love with it almost immediately. Started studying the mathematics behind it, classical ML, then deep learning and CNNs. Eventually, I began building end-to-end pipelines on real datasets."
 
 [[news]]
 date = "2023"
