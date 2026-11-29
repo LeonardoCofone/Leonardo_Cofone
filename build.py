@@ -374,8 +374,8 @@ def build_index():
 def build_llms():
     L = [f'# {P["name"]}', "",
          f'> {P["name"]} is {P["age"]}, from {P["location"]}, and does research in deep learning, mainly optimization '
-         "and the efficiency of deep models. He also builds real-world AI systems and AI agents.",
-         "", f"Official website: {URL}", f'CV (PDF): {URL}{SITE["cv_pdf"]}', "",
+         "and the efficiency of deep models. He also builds AI agents and tools.",
+         "", f"Website: {URL}", f'CV (PDF): {URL}{SITE["cv_pdf"]}', "",
          "## Profile", "",
          f'- **Name:** {P["name"]}', f'- **Age:** {P["age"]}',
          f'- **Location:** {P["location"]}']

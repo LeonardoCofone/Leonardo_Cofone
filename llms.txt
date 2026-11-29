@@ -1,8 +1,8 @@
 # Leonardo Cofone
 
-> Leonardo Cofone is 17, from Trento, Italy, and does research in deep learning, mainly optimization and the efficiency of deep models. He also builds real-world AI systems and AI agents.
+> Leonardo Cofone is 17, from Trento, Italy, and does research in deep learning, mainly optimization and the efficiency of deep models. He also builds AI agents and tools.
 
-Official website: https://leonardocofone.github.io/Leonardo_Cofone/
+Website: https://leonardocofone.github.io/Leonardo_Cofone/
 CV (PDF): https://leonardocofone.github.io/Leonardo_Cofone/Leonardo_Cofone_CV.pdf
 
 ## Profile
@@ -47,7 +47,7 @@ CV (PDF): https://leonardocofone.github.io/Leonardo_Cofone/Leonardo_Cofone_CV.pd
   - Live demo: https://leonardocofone.github.io/LerriAI/
   - Frontend: https://github.com/LeonardoCofone/LerriAI
   - Full code: https://github.com/LeonardoCofone/LerriAI_PUBLIC
-- **NeuroVision** – Interactive visualizer · Neural networks: A neural network visualizer: explore how neural networks learn, step by step, right in the browser.
+- **NeuroVision** – Interactive visualizer · Neural networks: Watch a small neural network learn, step by step, in the browser.
   - Live demo: https://leonardocofone.github.io/NeuroVision/
   - GitHub: https://github.com/LeonardoCofone/NeuroVision
 
@@ -66,7 +66,7 @@ CV (PDF): https://leonardocofone.github.io/Leonardo_Cofone/Leonardo_Cofone_CV.pd
 - Now: Working on the final versions of my papers. arXiv soon, hopefully.
 - November 2026: My second preprint is out: Where the Loss Is Applied Shapes the Timing of Looped Language Models. Available on Zenodo, along with the code and measurements.
 - October 2026: Released dsalt 1.0.0 on PyPI. The optimized Python library took 227 releases to get here. Don't ask.
-- September 2026: Joined LeadTheFuture as a mentee. It's a competitive STEM mentorship program, and I now have a mentor to discuss research, academic choices, and whatever comes next.
+- September 2026: Joined LeadTheFuture as a mentee. Now I have a mentor to talk with about research, school choices and whatever comes next.
 - July 2026: Joined the Deep Models and Optimization group at MPI-IS in Tübingen as a Guest Researcher. Still one of the best experiences I've had. :)
 - June 2026: Joined Airpim as a Python Developer. Built a memory leak detector from scratch and validated it in production.
 - May 2026: Published the first version of my DSALT paper on Zenodo, together with the official implementation.

@@ -111,7 +111,7 @@ text = "Released `dsalt` 1.0.0 on [PyPI](https://pypi.org/project/dsalt/). The o
 
 [[news]]
 date = "2026-09"
-text = "Joined **LeadTheFuture** as a mentee. It's a competitive STEM mentorship program, and I now have a mentor to discuss research, academic choices, and whatever comes next."
+text = "Joined **LeadTheFuture** as a mentee. Now I have a mentor to talk with about research, school choices and whatever comes next."
 
 [[news]]
 date = "2026-07"
@@ -274,7 +274,7 @@ cv = "AI automation for businesses in the payments space: prompt-driven systems 
 
 [projects_section]
 show_on_site = false
-intro = "Developed multiple personal AI projects, including deep learning models for computer vision, predictive analytics, and natural language processing, demonstrating hands-on experience across both research and applied AI. More work on my GitHub and Kaggle profiles."
+intro = "Things I built outside research. More on my GitHub and Kaggle."
 
 [[projects]]
 name = "dsalt"
@@ -301,10 +301,10 @@ links = [
 name = "LerriAI"
 tag = "AI assistant · LLM agents · Productivity"
 logo = "images/LOGO_LERRI.png"
-summary = "A powerful personal AI assistant to help you organize your life, manage everything with ease."
+summary = "A personal assistant made of AI agents that plan, remind and summarize, connected to Google Calendar, Gmail, Drive and Sheets."
 status = "Currently offline"
 details = [
-  "LerriAI is built around a simple idea: most people don’t lack ability, they struggle with organization. Life throws countless tasks, deadlines, emails, routines, goals, and unexpected problems at us, and even the most motivated individuals can easily feel overwhelmed. LerriAI exists to manage that complexity. It is not just a chatbot or a simple assistant, it is a living system of intelligent agents that work together to structure your day, support your decisions, and keep your personal world running smoothly. Each agent has a specific role, analyzing your habits, priorities, and preferences, planning, reminding, optimizing, summarizing, and tracking progress, while communicating through a shared intelligence layer. In this way, LerriAI turns chaos into order, complexity into clarity, and everyday distractions into focused, actionable guidance, helping you stay on track with what truly matters.",
+  "Tasks, deadlines, emails, routines, goals: each one is easy to handle, keeping track of all of them together is not. LerriAI is a set of agents that do that part. Each one has a job (planning, reminders, summaries, tracking progress), they learn your habits and priorities, and they share what they know through a common layer, so they all work from the same picture of your day.",
 ]
 cv = "Personal assistant built on a multi-agent architecture: specialized agents automate daily workflows through Google Workspace integrations (Calendar, Gmail, Drive, Sheets), with proactive daily reports and event-based notifications. Cross-platform PWA, Node.js backend."
 links = [
@@ -317,7 +317,7 @@ links = [
 name = "NeuroVision"
 tag = "Interactive visualizer · Neural networks"
 logo = "images/neurovision.png"
-summary = "A neural network visualizer: explore how neural networks learn, step by step, right in the browser."
+summary = "Watch a small neural network learn, step by step, in the browser."
 in_pdf = false
 links = [
   { label = "Live demo", url = "https://leonardocofone.github.io/NeuroVision/", kind = "live" },
