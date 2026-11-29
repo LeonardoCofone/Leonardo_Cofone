@@ -2,8 +2,8 @@
 url = "https://leonardocofone.github.io/Leonardo_Cofone/"
 cv_pdf = "Leonardo_Cofone_CV.pdf"
 title = "Leonardo Cofone"
-description = "Leonardo Cofone, 17, from Trento, Italy. I do research in deep learning, mostly on optimization and the efficiency of neural networks. Papers, projects and CV."
-social_description = "Deep learning research, mostly optimization and efficiency. Papers, projects, CV."
+description = "Leonardo Cofone, 17, from Trento, Italy. I do research in deep learning, mostly on optimization and the efficiency of neural networks. Papers, work and CV."
+social_description = "Deep learning research, mostly optimization and efficiency. Papers, work, CV."
 keywords = "Leonardo Cofone, leonardo cofone, Leonardo Cofone website, Deep Learning, Machine Learning, Optimization, Efficient Deep Learning, Neural Networks, Large Language Models, Artificial Intelligence, Python, GitHub, Kaggle"
 
 [profile]
@@ -42,7 +42,7 @@ items = [
 [[about]]
 title = "Things I got wrong"
 items = [
-  "I thought AI was 100,000 nested if statements hahahah.",
+  "I thought AI was 100,000 nested if statements haha.",
   "I thought a paper was an idea plus a couple of experiments. Then I found out how many experiments it takes before you can write one sentence without overclaiming.",
 ]
 
@@ -123,6 +123,10 @@ text = "Joined the Deep Models and Optimization group at **MPI-IS** in Tübingen
 [[news]]
 date = "2026-06"
 text = "Joined **Airpim** as a Python Developer. Built a memory leak detector from scratch and validated it in production."
+
+[[news]]
+date = "2026-05"
+text = "[ICAR-CNR](https://www.icar.cnr.it/) gave me access to its HPC cluster to run the experiments for the next version of DSALT."
 
 [[news]]
 date = "2026-05"
@@ -218,6 +222,7 @@ text = [
   "They liked the idea behind DSALT and gave me access to their HPC cluster (ICAR is the CNR's Institute for High Performance Computing and Networking), so that's where its experiments ran.",
   "I also presented my research there and talked through recent papers and experimental results with the researchers.",
 ]
+cv = "Access to the ICAR-CNR HPC cluster to run the experiments for the next version of DSALT. Also presented my research and discussed recent papers and results with researchers at the institute."
 
 [[experience]]
 role = "Guest Researcher"
