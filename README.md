@@ -18,4 +18,4 @@ I'm 17, from Trento, Italy, and I do research in deep learning, mostly optimizat
 
 All the content is in `content.toml`. Running `python build.py` (Python 3.11+, no dependencies) turns it into `index.html`, `llms.txt` and `sitemap.xml`, so those three are never edited by hand.
 
-The CV is separate: edit `cv/cv.html`, then run `cv/CREA_PDF.bat` (needs Google Chrome). It writes `Leonardo_Cofone_CV.pdf`.
+The CV is separate: edit `cv/cv.html`, then run `cv/CREA_PDF.bat` (needs Google Chrome). It writes `Leonardo_Cofone_CV.pdf`, the public version without a phone number. If `cv/telefono.txt` exists, it also writes `cv/Leonardo_Cofone_CV_privato.pdf` with the number; both stay out of git.
