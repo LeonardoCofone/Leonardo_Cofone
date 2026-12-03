@@ -122,15 +122,15 @@ function initMenu() {
   document.addEventListener('keydown', e => { if (e.key === 'Escape') setOpen(false); });
 }
 
-function monthAfter(ym) {
+function monthStart(ym) {
   const [y, m] = ym.split('-').map(Number);
-  return new Date(y, m, 1);
+  return new Date(y, m - 1, 1);
 }
 
 function updateEndDates() {
   const now = new Date();
   document.querySelectorAll('span[data-end]').forEach(el => {
-    if (now < monthAfter(el.dataset.end)) return;
+    if (now < monthStart(el.dataset.end)) return;
     const [ey, em] = el.dataset.end.split('-').map(Number);
     el.textContent = new Date(ey, em - 1, 1).toLocaleString('en-US', { month: 'long', year: 'numeric' });
     if (el.dataset.start) {
@@ -162,8 +162,32 @@ if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 window.addEventListener('load', () => { window.scrollTo(0, 0); moveIndicator(); });
 if (document.fonts) document.fonts.ready.then(moveIndicator);
 
+function initForm() {
+  const form = document.querySelector('form.form');
+  if (!form || !window.fetch) return;
+  const status = form.querySelector('.form-status');
+  const btn = form.querySelector('button[type="submit"]');
+  const next = form.querySelector('input[name="_next"]');
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    btn.disabled = true;
+    status.textContent = 'Sending...';
+    try {
+      const res = await fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+        method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || String(data.success) === 'false') throw new Error(data.message || res.status);
+      location.href = next ? next.value : 'thanks.html';
+    } catch (err) {
+      HTMLFormElement.prototype.submit.call(form);
+    }
+  });
+}
+
 updateEndDates();
 initMenu();
+initForm();
 showView();
 
 const nameEl = document.getElementById('hackingNameTitle');

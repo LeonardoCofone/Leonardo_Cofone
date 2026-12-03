@@ -52,7 +52,7 @@ def month_label(s, short=False):
 
 def ended(end):
     y, m = ym(end)
-    return TODAY >= dt.date(y + (m == 12), m % 12 + 1, 1)
+    return TODAY >= dt.date(y, m, 1)
 
 def started(start):
     y, m = ym(start)
@@ -294,9 +294,11 @@ def build_index():
         <input id="f-subject" type="text" name="subject" placeholder="Subject" required>
         <label for="f-message">Message</label>
         <textarea id="f-message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
         <button type="submit">Send</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
         <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_cc" value="{esc(P["email"])}">
+        <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_subject" value="Nuovo messaggio dal sito Leonardo Cofone">
         <input type="hidden" name="_next" value="{URL}thanks.html">
       </form>""", "Say hi")

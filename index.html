@@ -180,7 +180,7 @@
     <section id="experience" class="view" aria-label="Experience"><h2><span>Experience</span></h2><ol class="entries">
         <li class="entry">
           <h3>Guest Researcher <span class="at">–</span> <a href="https://is.mpg.de/" target="_blank" rel="noopener noreferrer">Max Planck Institute for Intelligent Systems</a></h3>
-          <p class="meta"><span class="when">July 2026 – <span data-start="2026-07" data-end="2026-12">Present</span></span> · Tübingen, Germany · Hybrid</p>
+          <p class="meta"><span class="when">July 2026 – December 2026</span> · <span class="dur">6 months</span> · Tübingen, Germany · Hybrid</p>
           <p>Six months in the Deep Models and Optimization group, working on looped models and on making deep architectures more efficient.</p><p>I read a lot, presented my paper to the group and got feedback from people with far more experience than me. It changed how I do research.</p>
         </li>
         <li class="entry">
@@ -291,9 +291,11 @@
         <input id="f-subject" type="text" name="subject" placeholder="Subject" required>
         <label for="f-message">Message</label>
         <textarea id="f-message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
         <button type="submit">Send</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
         <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_cc" value="leonardo.cofone5@gmail.com">
+        <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_subject" value="Nuovo messaggio dal sito Leonardo Cofone">
         <input type="hidden" name="_next" value="https://leonardocofone.github.io/Leonardo_Cofone/thanks.html">
       </form></section>
