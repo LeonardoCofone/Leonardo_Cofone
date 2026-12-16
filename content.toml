@@ -62,6 +62,13 @@ desc = "My researcher ID. Papers and research outputs live here"
 icon = "orcid"
 
 [[links]]
+label = "arXiv"
+url = "https://arxiv.org/a/cofone_l_1"
+handle = "arxiv.org/a/cofone_l_1"
+desc = "My papers on arXiv, always in their latest version"
+icon = "arxiv"
+
+[[links]]
 label = "GitHub"
 url = "https://github.com/LeonardoCofone"
 handle = "github.com/LeonardoCofone"
@@ -102,7 +109,11 @@ note = "Yeah, this might be a little outdated. I'm usually too busy doing the th
 
 [[news]]
 date = "Now"
-text = "Working on the final versions of my papers. arXiv soon, hopefully."
+text = "Working on the final version of my looped language models paper. arXiv soon, hopefully."
+
+[[news]]
+date = "2026-12"
+text = "My first paper is on [arXiv](https://arxiv.org/abs/2612.17467): *DSALT: Sparse Attention with Adaptive Windows and Content-Selected Landmarks*."
 
 [[news]]
 date = "2026-11"
@@ -184,15 +195,15 @@ authors = "Leonardo Cofone"
 year = 2026
 status = "Preprint"
 topics = "Transformer architectures · Sparse attention"
-summary = "Looks at how dense softmax attention degrades token representations as layers stack up, and proposes a sparse attention that combines an adaptive local window with a few landmark tokens chosen by content."
+summary = "Proposes a sparse attention that combines an adaptive local window with a few landmark tokens chosen by content, and tests what it costs and gains on long contexts, up to 131,072 tokens."
 ack = "Experiments run on compute provided by [ICAR-CNR](https://www.icar.cnr.it/), the Institute for High Performance Computing and Networking of the National Research Council of Italy."
 details = [
-  "Dense softmax attention spreads some weight over every token. Over long contexts and many layers that adds up to noise, and token embeddings start to look more and more alike.",
-  "DSALT keeps a local window around each token and adds a few landmark tokens picked from the whole sequence. The landmarks are chosen with an energy-based score that weighs how strong a token's representation is and how much it matters for the output.",
-  "The goal is to cut the token interactions that add nothing while keeping long-range dependencies, so representations get better and the computation gets cheaper. Along the way I also look at how attention structure relates to rank and to how information flows through deep networks.",
+  "Each token attends to a local window whose size it predicts, plus a few distant landmark tokens chosen by a score built from their value and hidden-state norms. A custom Triton kernel computes attention only on those tokens.",
+  "At the training length of 4,096 tokens, DSALT costs 1 to 3% in perplexity in the models trained from scratch. At 131,072 tokens it reaches 23.9 against 79.6 for dense attention on the 48-layer model. With the whole-sequence landmark selection used in the kernel, it runs 3.6 to 7.3 times faster than FlashAttention at that length, and up to 2.5 times slower at 4,096 tokens.",
+  "A plain sliding window degrades almost as little (25.8 on a single seed), so much of the gain is shared by sparse methods. What sets DSALT apart is that its predictions still depend on the distant context, though by a small amount.",
 ]
 links = [
-  { label = "Paper (Zenodo)", url = "https://doi.org/10.5281/zenodo.19312826", kind = "paper" },
+  { label = "Paper (arXiv)", url = "https://arxiv.org/abs/2612.17467", kind = "paper" },
   { label = "Code", url = "https://github.com/LeonardoCofone/DSALT", kind = "code" },
   { label = "Python library", url = "https://github.com/LeonardoCofone/dsalt-library", kind = "package" },
 ]
@@ -233,9 +244,9 @@ affiliation = false
 location = "Tübingen, Germany"
 mode = "Hybrid"
 start = "2026-07"
-end = "2026-12"
+end = "2026-11"
 text = [
-  "Six months in the Deep Models and Optimization group, working on looped models and on making deep architectures more efficient.",
+  "Five months in the Deep Models and Optimization group, working on looped models and on making deep architectures more efficient.",
   "I read a lot, presented my paper to the group and got feedback from people with far more experience than me. It changed how I do research.",
 ]
 cv = "I worked through recent literature on efficient deep architectures and presented my own paper and independent work to the group, discussing directions for improving how deep models scale. Working in that environment and getting feedback from researchers with far more experience than me changed how I approach research problems."

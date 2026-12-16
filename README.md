@@ -8,6 +8,7 @@ I'm 17, from Trento, Italy, and I do research in deep learning, mostly optimizat
 
 - Email: leonardo.cofone5@gmail.com
 - ORCID: https://orcid.org/0009-0003-3809-2211
+- arXiv: https://arxiv.org/a/cofone_l_1
 - GitHub: https://github.com/LeonardoCofone
 - Kaggle: https://www.kaggle.com/zlatan599
 - LinkedIn: https://www.linkedin.com/in/leonardo-cofone/
