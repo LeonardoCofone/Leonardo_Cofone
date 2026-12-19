@@ -69,6 +69,13 @@ desc = "My papers on arXiv, always in their latest version"
 icon = "arxiv"
 
 [[links]]
+label = "Google Scholar"
+url = "https://scholar.google.com/citations?user=P1e5Ix4AAAAJ"
+handle = "Google Scholar"
+desc = "My papers and who cites them"
+icon = "scholar"
+
+[[links]]
 label = "GitHub"
 url = "https://github.com/LeonardoCofone"
 handle = "github.com/LeonardoCofone"
