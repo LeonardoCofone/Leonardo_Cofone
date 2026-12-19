@@ -1,8 +1,9 @@
 [site]
 url = "https://leonardocofone.github.io/Leonardo_Cofone/"
 cv_pdf = "Leonardo_Cofone_CV.pdf"
-title = "Leonardo Cofone | Not a boring portfolio, I promise"
-description = "Leonardo Cofone, 17, from Trento, Italy. I do research in deep learning, mostly on optimization and the efficiency of neural networks. Papers, work and CV."
+title = "Leonardo Cofone"
+description = "Hi, I'm Leonardo! I'm 17 and really passionate about AI. Blame Jarvis. Here you'll find what I do, what I like and a few bad jokes."
+formal_description = "Leonardo Cofone, 17, from Trento, Italy. I do research in deep learning, mostly on optimization and the efficiency of neural networks. Papers, work and CV."
 social_description = "Deep learning research, mostly optimization and efficiency. Papers, work, CV."
 keywords = "Leonardo Cofone, leonardo cofone, Leonardo Cofone website, Deep Learning, Machine Learning, Optimization, Efficient Deep Learning, Neural Networks, Large Language Models, Artificial Intelligence, Python, GitHub, Kaggle"
 
@@ -16,6 +17,7 @@ email_desc = "The fastest way to reach me. I actually read it."
 intro = [
   "I'm Leonardo. I do machine learning research, mostly on how deep models learn and how to make them cheaper. I'm 17, I live in Trento, Italy, and yes, I still have to go to high school in the mornings :(",
 ]
+links_hint = "Too many icons, I know... They're all explained in [Say hi](#contact)."
 about_outro = "I love people\u00a0:) If you want to talk about any of this, [write me](#contact)."
 
 [[about]]
@@ -50,7 +52,8 @@ items = [
 title = "A normal day"
 text = [
   "School, library, work, study, training, study, sleep. Repeat.",
-  "I do triple jump: hop, step, jump. Basically a looped model with three iterations. I also play chess.",
+  "I do triple jump: hop, step, jump. Basically a looped model with three iterations. This one was really bad, I know...",
+  "I also play chess.",
   "Things that help: pizza, Laufey, VS Code, a good paper (lately [Exclusive Self Attention](https://arxiv.org/abs/2603.09078)), and *Understanding Analysis* by Stephen Abbott, which I read for fun. Yes, I know.",
 ]
 
@@ -72,7 +75,7 @@ icon = "arxiv"
 label = "Google Scholar"
 url = "https://scholar.google.com/citations?user=P1e5Ix4AAAAJ"
 handle = "Google Scholar"
-desc = "My papers and who cites them"
+desc = "My papers and who cites them (usually they don't)"
 icon = "scholar"
 
 [[links]]

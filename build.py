@@ -111,9 +111,9 @@ ICONS = {
 }
 
 def socials():
-    out = [f'<a href="mailto:{esc(P["email"])}" aria-label="Email" title="Email">{ICONS["mail"]}</a>']
+    out = [f'<a href="mailto:{esc(P["email"])}" aria-label="Email" data-desc="{esc(P.get("email_desc", ""))}">{ICONS["mail"]}</a>']
     out += [f'<a href="{esc(l["url"])}" target="_blank" rel="noopener noreferrer" aria-label="{esc(l["label"])}" '
-            f'title="{esc(l["label"])}">{ICONS[l["icon"]]}</a>' for l in C["links"] if l.get("in_row", True)]
+            f'data-desc="{esc(l.get("desc", ""))}">{ICONS[l["icon"]]}</a>' for l in C["links"] if l.get("in_row", True)]
     return f'<div class="socials">{"".join(out)}</div>'
 
 def social_list():
@@ -145,7 +145,7 @@ def build_jsonld():
         "url": URL,
         "image": {"@type": "ImageObject", "url": URL + "images/favicon.png", "width": 180, "height": 180},
         "email": "mailto:" + P["email"],
-        "description": SITE["description"],
+        "description": SITE["formal_description"],
         "nationality": "Italian",
         "knowsLanguage": ["it", "en", "de"],
         "knowsAbout": ["Artificial Intelligence", "Machine Learning", "Deep Learning",
@@ -171,7 +171,7 @@ def build_jsonld():
     graph = [person, {
         "@type": "WebSite", "@id": URL + "#website", "url": URL,
         "name": P["name"],
-        "description": SITE["description"],
+        "description": SITE["formal_description"],
         "inLanguage": "en",
         "author": {"@id": URL + "#person"}, "publisher": {"@id": URL + "#person"},
     }]
@@ -199,6 +199,7 @@ def build_index():
       <h1><span id="hackingNameTitle" title="Click me">{esc(P["name"])}</span></h1>
       <p class="sub">{P["age"]} years old · {esc(P["location"])}</p>
       <div class="links">{socials()}<a class="cv-link" href="{esc(SITE["cv_pdf"])}" download>Download CV</a></div>
+      {f'<p class="links-hint">{inline(P["links_hint"])}</p>' if P.get("links_hint") else ""}
       <div class="intro">{paras(P["intro"])}</div>
       {about_lists}
       {f'<p class="outro">{inline(P["about_outro"])}</p>' if P.get("about_outro") else ""}""")
@@ -316,7 +317,7 @@ def build_index():
   <meta name="description" content="{esc(SITE["description"])}">
   <meta name="keywords" content="{esc(SITE["keywords"])}">
   <meta name="author" content="{esc(P["name"])}">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <link rel="canonical" href="{URL}">
 
   <meta property="og:title" content="{esc(P["name"])}">

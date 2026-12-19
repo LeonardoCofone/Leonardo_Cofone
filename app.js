@@ -185,9 +185,29 @@ function initForm() {
   });
 }
 
+function initLinksHint() {
+  const hint = document.querySelector('.links-hint');
+  const row = document.querySelector('.socials');
+  if (!hint || !row) return;
+  const initial = hint.innerHTML;
+  const show = a => {
+    const name = document.createElement('strong');
+    name.textContent = a.getAttribute('aria-label');
+    hint.replaceChildren(name, a.dataset.desc ? ' · ' + a.dataset.desc : '');
+  };
+  const reset = () => { hint.innerHTML = initial; };
+  row.querySelectorAll('a').forEach(a => {
+    a.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') show(a); });
+    a.addEventListener('focus', () => { if (a.matches(':focus-visible')) show(a); });
+    a.addEventListener('blur', reset);
+  });
+  row.addEventListener('pointerleave', reset);
+}
+
 updateEndDates();
 initMenu();
 initForm();
+initLinksHint();
 showView();
 
 const nameEl = document.getElementById('hackingNameTitle');

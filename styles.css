@@ -77,6 +77,8 @@ h3 { font-size: 1.05rem; font-weight: 600; color: var(--ink); line-height: 1.4; 
 .socials a { color: var(--muted); display: inline-flex; transition: color .2s ease, transform .2s ease; }
 .socials a:hover { color: var(--ink); transform: translateY(-2px); }
 .socials svg { width: 21px; height: 21px; }
+.links-hint { margin-top: 12px; color: var(--muted); font-size: .93rem; }
+.links-hint strong { color: var(--ink); font-weight: 500; }
 .social-list { list-style: none; margin-top: 26px; border-top: 1px solid var(--line); }
 .social-list li { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .social-list a { display: inline-flex; align-items: center; gap: 14px; min-width: 0; text-decoration: none; color: var(--ink); }
